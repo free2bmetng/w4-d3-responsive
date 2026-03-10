@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 4</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body class="min-h-screen p-6">
+    <header></header>
+    <h1 class="text-2xl font-bold text-slate-800">Carousel Demo!</h1>
+    <main class="flex flex-col items-center">
+      <div class="flex justify-between items-center">
+        <button class="bg-slate-800 px-3 py-2 rounded text-white" id="prev">
+          Prev
+        </button>
+        <p id="label">Slide 1</p>
+        <button class="bg-slate-800 px-3 py-2 rounded text-white" id="next">
+          Next
+        </button>
+      </div>
+      <div class="mt-4 flex flex-col items-center">
+        <div class="w-[10rem]" id="slide1">
+          <img class="w-full" src="denim.jpg" alt="denim textured wall" />
+        </div>
+        <div class="w-[10rem] hidden" id="slide2">
+          <img class="w-full" src="dust.jpg" alt="" />
+        </div>
+        <div class="w-[10rem] hidden" id="slide3">
+          <img class="w-full" src="sparkle.jpg" alt="" />
+        </div>
+        <div class="w-[10rem] hidden" id="slide4">
+          <img class="w-full" src="street.jpg" alt="" />
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
